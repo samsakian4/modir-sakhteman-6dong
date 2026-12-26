@@ -9,14 +9,14 @@
 - پوش وب (sw.js) به همه‌ی دستگاه‌های ثبت‌شده‌ی ساختمان
 - پیوست تصویر/PDF (حداکثر ۸MB) روی هزینه، پرداخت و دریافت شارژ؛ فقط مدیر می‌تواند اضافه/حذف کند
 
-## Supabase (پروژه‌ی pzknshdvkrhvgauooiqz)
+## Supabase (پروژه‌ی twkzifnwqstchmhqwfbu)
 - جدول‌ها: `notifications`, `attachments`, `push_subscriptions`, `push_config` (+ جدول‌های قبلی اپ)
 - RLS: درج/حذف اعلان و پیوست فقط مدیر؛ خواندن برای همه‌ی کاربران واردشده
 - ترایگر روی `notifications` → pg_net → `notify-push`
 - بکت خصوصی Storage با نام `attachments` (حد ۸MB، image/pdf)
 - کلید عمومی VAPID داخل index.html است؛ کلید خصوصی فقط در `push_config`
 
-نکته: فایل‌های SQL مایگریشن در این بسته نیست (در زمان ساخت بسته دیتابیس در دسترس نبود). اسکیما روی خود پروژه‌ی Supabase موجود است.
+اسکیمای کامل (جدول‌ها، RLS، توابع، ترایگر، بکت Storage) در `supabase/migrations/0001_schema.sql` است. کلیدهای VAPID در جدول `push_config` ساخته می‌شوند و در ریپو نیستند.
 
 ## راه‌اندازی
 1. محتوای `app/` را روی هاست استاتیک آپلود کن.
